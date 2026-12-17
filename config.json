@@ -1,0 +1,136 @@
+{
+  "site_name": "The Lou Sports Talk",
+  "domain": "https://www.YOURDOMAIN.com",
+  "tagline": "St. Louis sports. All in one place.",
+  "feed_url": "https://feeds.megaphone.fm/PHL9204486724",
+  "email": "ethancolehannaford@gmail.com",
+  "logo": "assets/logo.png",
+  "links": {
+    "instagram": "https://www.instagram.com/lousportstalk_/",
+    "youtube": "https://www.youtube.com/playlist?list=PLsNvKG83xZhiai1_RMVZSbwIxDuqjXPE_",
+    "spotify": "https://open.spotify.com/show/0ad6oJj8J0GDa3mok3TdZP",
+    "apple": "https://podcasts.apple.com/us/podcast/the-lou-sports-talk/id1644045645",
+    "x": "https://x.com/lousportstalk_",
+    "facebook": "https://www.facebook.com/profile.php?id=100092594806512"
+  },
+  "about_story": [
+    "Back in the Winter of 2021, three friends who all loved sports wanted a platform to be able to share their thoughts and opinions with one another. Over the coming months, ideas and plans formed and eventually led to The Lou Sports Talk.",
+    "Since Spring of 2022, Ethan Hannaford has been joined by a collection of co-hosts and contributors with high quality backgrounds in sports. Over the years, the crew has been joined by some of the biggest names in St. Louis sports.",
+    "Then in the summer of 2025, the boys partnered with STL Sports Central, where they've seen numbers continue to grow more than ever.",
+    "What The Lou Sports Talk provides is weekly St. Louis sports talk content that provides a deep level of analysis and debate over the trending topics of our teams. You'll often see very well known broadcasters & media members joining to add different perspectives. We hope you join us!"
+  ],
+  "crew": [
+    {
+      "name": "Ethan Hannaford",
+      "role": "Host & Producer",
+      "bio": [
+        "Contributor for STL Sports Central",
+        "Broadcaster at Lindenwood & McKendree University",
+        "Former St. Louis Cardinals Clubhouse Reporter for KMOX",
+        "Producer for Audacy St. Louis"
+      ]
+    },
+    {
+      "name": "TJ Williamson",
+      "role": "Football Contributor",
+      "bio": [
+        "One of the Original Co-Hosts"
+      ]
+    },
+    {
+      "name": "Daniel Hinkamp",
+      "role": "St. Louis Blues Contributor",
+      "bio": [
+        "St. Louis Blues Reporter for KMOX",
+        "Lindenwood Lions Hockey Radio Broadcaster"
+      ]
+    },
+    {
+      "name": "Dylan Hampel",
+      "role": "Contributor",
+      "bio": []
+    },
+    {
+      "name": "Joshua Barclay",
+      "role": "Cardinals Contributor & Prospects Expert",
+      "bio": []
+    },
+    {
+      "name": "Adam Akbani",
+      "role": "Cardinals & College Football Contributor",
+      "bio": [
+        "Prospect Expert",
+        "Writer for “Just Baseball” Media"
+      ]
+    }
+  ],
+  "partner": {
+    "name": "YouPlaySports",
+    "blurb": "Find and join pickup games near you: basketball, soccer, tennis and pickleball.",
+    "button": "Visit YouPlaySports",
+    "url": "https://www.youplaysportsapp.com/",
+    "logo": "assets/youplaysports.png"
+  },
+  "teams": [
+    {
+      "slug": "cardinals",
+      "name": "Cardinals",
+      "short": "Cardinals",
+      "emoji": "⚾",
+      "css": "c",
+      "keywords": [
+        "cardinals",
+        "cardinal",
+        "cards",
+        "redbirds"
+      ],
+      "card": "Season recaps, trades, roster moves and reactions.",
+      "blurb": "Every episode where we dig into the St. Louis Cardinals: season recaps, trade deadline moves, roster questions and what comes next."
+    },
+    {
+      "slug": "blues",
+      "name": "Blues",
+      "short": "Blues",
+      "emoji": "🏒",
+      "css": "b",
+      "keywords": [
+        "blues"
+      ],
+      "card": "Season previews, trades and offseason moves.",
+      "blurb": "Everything St. Louis Blues: season previews, trades, offseason additions and where the team is headed."
+    },
+    {
+      "slug": "mizzou",
+      "name": "Mizzou / College Football",
+      "short": "Mizzou",
+      "emoji": "🐯",
+      "css": "m",
+      "keywords": [
+        "mizzou",
+        "missouri tigers",
+        "college football",
+        "cfb"
+      ],
+      "card": "Tigers football and the college game.",
+      "blurb": "Mizzou football and the bigger college football picture, from playoff hopes to what's next for the Tigers."
+    },
+    {
+      "slug": "nfl",
+      "name": "NFL",
+      "short": "NFL",
+      "emoji": "🏈",
+      "css": "n",
+      "keywords": [
+        "nfl",
+        "chiefs",
+        "super bowl"
+      ],
+      "card": "Season projections and the league's biggest storylines.",
+      "blurb": "The NFL through a St. Louis lens: season projections, playoff races and the biggest storylines in the league."
+    }
+  ],
+  "mic_drop": {
+    "enabled": true,
+    "embed": "<iframe src=\"https://www.speakpipe.com/widget/inline/ag86jpqbu9ugj6qr693nxfoajlniw99y\" allow=\"microphone\" width=\"100%\" height=\"200\" frameborder=\"0\" title=\"Record your Mic Drop\"></iframe>\n<script async src=\"https://www.speakpipe.com/widget/loader.js\" charset=\"utf-8\"></script>"
+  }
+}

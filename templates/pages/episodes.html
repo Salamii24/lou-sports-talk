@@ -1,0 +1,29 @@
+<div class="wrap pagehead">
+  <h1>Episodes</h1>
+  <p>All {{count}} episodes of {{site_name}}, newest first. Search by guest or topic, or filter by team.</p>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="filters">
+      <label class="sr-only" for="q">Search episodes</label>
+      <input id="q" type="search" placeholder="Search episodes, guests or topics" autocomplete="off">
+      <div class="chips" role="group" aria-label="Filter by team">
+        <button type="button" aria-pressed="true" data-team="all">All</button>{{chips}}
+      </div>
+    </div>
+    <p class="status" id="status" aria-live="polite"></p>
+    <div id="eplist">
+{{rows}}
+    </div>
+    <div class="morewrap"><button class="btn ghost" id="more" type="button">Show more episodes</button></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="head"><h2>Listen anywhere</h2></div>
+    <p class="meta">Every episode is also on your favorite podcast app.</p>
+    <div class="listen">{{listen_links}}</div>
+  </div>
+</section>

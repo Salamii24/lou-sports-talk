@@ -1,0 +1,227 @@
+/* ===== The Lou Sports Talk: shared styles =====
+   Brand colors live in :root. Change them here and every page updates. */
+:root{--bg:#0b1a33;--bg2:#10244a;--ink:#fff;--mute:#a9b7d0;--red:#d6283a;--blue:#3d7bff;--gold:#ffc94a;--line:#254070}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,Arial,sans-serif;padding-bottom:env(safe-area-inset-bottom,0px)}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;margin:0;line-height:1.02;letter-spacing:.01em}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+main{display:block}
+section{padding:64px 0}
+[hidden]{display:none!important}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:-9999px;top:8px;background:#fff;color:#0b1a33;padding:10px 16px;border-radius:4px;font-weight:600;z-index:100}
+.skip:focus{left:8px}
+.banner{background:var(--gold);color:#1a1400;text-align:center;padding:8px 12px;font-weight:600;font-size:14px}
+
+/* ----- navigation ----- */
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-family:Anton,sans-serif;font-size:20px}
+.logo i{width:38px;height:38px;border:2px dashed var(--mute);border-radius:50%;display:grid;place-items:center;font:600 9px Barlow;color:var(--mute);font-style:normal;text-align:center;line-height:1}
+.logo img{width:44px;height:44px;object-fit:cover;border-radius:5px}
+.links{display:flex;gap:22px;font-weight:600;flex-wrap:wrap;align-items:center}
+.links a:hover{color:var(--blue)}
+.links a[aria-current]{border-bottom:2px solid var(--red)}
+.btn{display:inline-block;background:var(--red);color:#fff;font-weight:600;padding:12px 22px;border-radius:4px;border:0;font-size:16px;cursor:pointer;font-family:inherit}
+.btn:hover{filter:brightness(1.1)}
+.btn.ghost{background:transparent;border:2px solid var(--line)}
+.btn.ghost:hover{border-color:var(--blue)}
+
+/* ----- hero (home) ----- */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);border-bottom:4px solid var(--red)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:90px}
+.hero h1{font-size:clamp(54px,12vw,128px);margin-top:56px}
+.hero h1 span{display:block;color:var(--red)}
+.hero p{max-width:480px;color:var(--mute);font-size:19px;margin:22px 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.socials{display:flex;gap:18px;margin-top:26px;color:var(--mute);font-size:14px;font-weight:500;flex-wrap:wrap}
+.socials a:hover{color:#fff}
+.arch{position:absolute;right:-30px;bottom:-4px;width:min(54vw,520px);z-index:1;opacity:.9}
+.sky{position:absolute;left:0;right:0;bottom:0;height:70px;z-index:1;opacity:.5}
+
+/* ----- inner page headers ----- */
+.sub{background:var(--bg2);border-bottom:4px solid var(--red)}
+.pagehead{padding-top:56px;padding-bottom:8px}
+.pagehead h1{font-size:clamp(44px,9vw,84px)}
+.pagehead p{color:var(--mute);max-width:560px;font-size:18px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;margin-bottom:26px;gap:8px 12px}
+.head h2{font-size:clamp(34px,6vw,52px)}
+.head a{color:var(--blue);font-weight:600;white-space:nowrap}
+.band{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ----- featured episode ----- */
+.feature{display:grid;grid-template-columns:1.1fr 1fr;background:var(--bg2);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.art{position:relative;min-height:300px;background:repeating-linear-gradient(135deg,#16305e 0 14px,#13294f 14px 28px);display:grid;place-items:center;color:var(--mute);font-size:13px;text-align:center}
+.art .cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.fbody{padding:30px}
+.board{display:inline-flex;flex-wrap:wrap;gap:2px;background:#000;border-radius:3px;padding:3px;margin-bottom:16px;font:600 13px Barlow}
+.board b{background:#1b1b1b;color:var(--gold);padding:3px 10px;font-weight:600;letter-spacing:.06em}
+.fbody h3{font-size:34px;margin-bottom:12px}
+.fbody h3 a:hover{color:var(--blue)}
+.fbody p{color:var(--mute);margin:0 0 20px}
+audio{width:100%;display:block;margin:0 0 20px}
+.factions{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.meta{color:var(--mute);font-size:14px}
+.minis{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.mini{display:block;border:1px solid var(--line);border-radius:6px;padding:18px;background:var(--bg2);transition:border-color .15s}
+.mini:hover{border-color:var(--blue)}
+.mini small{color:var(--mute)}
+.mini h3{font-size:22px;margin-top:6px}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 12px;color:var(--mute);font-size:13px;font-weight:600;white-space:nowrap}
+a.tag:hover{border-color:var(--blue);color:#fff}
+.tagrow{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}
+
+/* ----- stats strip ----- */
+.statbar{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:34px 0}
+.statbar .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}
+.stat b{display:block;font:400 clamp(40px,7vw,68px)/1 Anton,Impact,sans-serif;color:#fff}
+.stat span{color:var(--mute);font-weight:500}
+
+/* ----- team cards (home) ----- */
+.teams{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.team{position:relative;min-height:250px;border-radius:6px;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;border:1px solid var(--line);transition:transform .15s}
+a.team:hover{transform:translateY(-3px)}
+.team .em{display:block;font-size:44px;line-height:1;margin-bottom:auto;padding-bottom:14px}
+.team h3{font-size:28px}
+.team p{margin:6px 0 0;color:#dbe4f5;font-size:15px}
+.team .count{margin-top:12px;font-weight:600;font-size:14px}
+.c{background:linear-gradient(160deg,#7d1623,#2a0c14)}
+.b{background:linear-gradient(160deg,#173f8f,#0a1c44)}
+.m{background:linear-gradient(160deg,#6b5200,#1a1400)}
+.n{background:linear-gradient(160deg,#2d3a52,#0c1220)}
+
+/* ----- teams hub ----- */
+.tblock{display:grid;grid-template-columns:300px 1fr;border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-bottom:18px;background:var(--bg2)}
+.tblock .side{padding:26px;display:flex;flex-direction:column;justify-content:flex-end;min-height:210px}
+.tblock .side .em{display:block;font-size:44px;line-height:1;margin-bottom:auto;padding-bottom:14px}
+.tblock .side h2{font-size:34px}
+.tblock .side p{margin:6px 0 0;color:#dbe4f5}
+.tblock .info{padding:26px}
+.tblock .info small{color:var(--mute)}
+.tblock .info h3{font-size:26px;margin:4px 0 14px}
+.tblock .info h3 a:hover{color:var(--blue)}
+.mutelabel{color:var(--mute);font-size:14px;margin:0 0 8px}
+
+/* ----- team pages ----- */
+.teamhero{padding:56px 0 48px;border-bottom:4px solid var(--red)}
+.teamhero .bigem{font-size:56px;display:block;margin-bottom:6px}
+.teamhero h1{font-size:clamp(44px,9vw,92px)}
+.teamhero p{max-width:580px;color:#dbe4f5;font-size:19px;margin:14px 0 0}
+.tstats{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.tstats span{background:rgba(0,0,0,.35);border-radius:999px;padding:5px 16px;font-weight:600;font-size:14px}
+.gchips{list-style:none;display:flex;gap:8px;flex-wrap:wrap;padding:0;margin:0}
+.gchips li{border:1px solid var(--line);border-radius:999px;padding:5px 14px;color:var(--mute)}
+.empty{color:var(--mute);font-size:18px}
+
+/* ----- episode archive ----- */
+.filters{display:grid;gap:14px;margin-bottom:14px}
+input[type=search]{width:100%;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:14px 16px;font:17px Barlow,Arial,sans-serif}
+input[type=search]::placeholder{color:var(--mute)}
+.chips{display:flex;gap:10px;flex-wrap:wrap}
+.chips button{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:7px 18px;font:500 15px Barlow,Arial,sans-serif;cursor:pointer}
+.chips button:hover{border-color:var(--blue)}
+.chips button[aria-pressed=true]{background:var(--blue);border-color:var(--blue)}
+.status{color:var(--mute);margin:0 0 14px;min-height:1.5em}
+.eprow{display:grid;grid-template-columns:96px 1fr auto;gap:16px;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:6px;background:var(--bg2);margin-bottom:10px;transition:border-color .15s}
+.eprow:hover{border-color:var(--blue)}
+.eprow .epn{font:400 22px Anton,Impact,sans-serif;color:var(--gold);letter-spacing:.04em;white-space:nowrap}
+.eprow strong{display:block;font-size:18px;line-height:1.3}
+.eprow small{color:var(--mute)}
+.morewrap{text-align:center;margin-top:20px}
+.listen{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;color:var(--blue);font-weight:600}
+.listen a:hover{color:#fff}
+
+/* ----- single episode ----- */
+.epage{padding:36px 0 56px}
+.crumbs{display:block;padding:0;color:var(--mute);font-size:14px;margin-bottom:18px}
+.epage .listen{margin:18px 0 30px}
+.crumbs a{color:var(--blue)}
+.epage h1{font-size:clamp(34px,6vw,60px);margin:6px 0 16px}
+.epage h2{font-size:30px;margin:34px 0 14px}
+.prose p{max-width:62ch;color:var(--mute);font-size:18px}
+.epage .prose p{margin:0 0 14px}
+.nextprev{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.nextprev .mini:only-child{grid-column:1/-1}
+.nextprev .next{text-align:right}
+
+/* ----- about / contact ----- */
+.crewgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.crewgrid h3{font-size:22px;margin-top:10px}
+.crewgrid p{color:var(--mute);margin:0}
+.ph{aspect-ratio:1/1;width:100%;object-fit:cover;border-radius:6px;background:repeating-linear-gradient(135deg,#16305e 0 14px,#13294f 14px 28px);display:grid;place-items:center;color:var(--mute);text-align:center;font-size:14px;padding:10px}
+.crew{display:grid;grid-template-columns:1fr 1.4fr;gap:28px;align-items:center}
+.crew h2{font-size:42px;margin-bottom:12px}
+.crew p{color:var(--mute);font-size:18px;margin:0 0 16px}
+.crewgrid p{font-size:15px;line-height:1.4}
+.lede{color:var(--mute);font-size:18px;max-width:62ch;margin:0 0 26px}
+@media(max-width:560px){.crewgrid{grid-template-columns:1fr 1fr;gap:14px}}
+.ph{object-position:50% 20%}
+img.ph{display:block;height:auto;padding:0}
+.members{display:grid;gap:22px}
+.member{display:grid;grid-template-columns:220px 1fr;gap:28px;align-items:start;border:1px solid var(--line);border-radius:6px;background:var(--bg2);padding:22px}
+.member h3{font-size:34px}
+.member .role{color:var(--gold);font-weight:600;margin:6px 0 14px}
+.member ul{margin:0;padding-left:20px;color:var(--mute);font-size:17px}
+.member li{margin:0 0 6px}
+.thumbs{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.thumbs img{display:block;width:96px;height:96px;object-fit:cover;object-position:50% 20%;border-radius:6px;border:1px solid var(--line)}
+.thumbs a:hover img{border-color:var(--blue)}
+@media(max-width:760px){.member{grid-template-columns:1fr}.member .ph{max-width:260px}}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ccard{border:1px solid var(--line);border-radius:6px;padding:24px;background:var(--bg2)}
+.ccard h3{font-size:26px;margin-bottom:8px}
+.ccard p{color:var(--mute);margin:0 0 18px}
+
+/* ----- partner ----- */
+.partner{display:grid;grid-template-columns:auto 1fr auto;gap:26px;align-items:center;border:1px solid var(--line);border-left:5px solid var(--blue);border-radius:6px;padding:26px;background:var(--bg2)}
+.partner .lg{width:90px;height:90px;border:2px dashed var(--mute);border-radius:14px;display:grid;place-items:center;color:var(--mute);font-size:12px;text-align:center}
+.partner img.lg{border:0;object-fit:contain}
+.partner h3{font-size:30px}
+.partner p{margin:6px 0 0;color:var(--mute)}
+.slots{margin-top:14px;color:var(--mute);font-size:14px}
+
+/* ----- footer ----- */
+footer{border-top:4px solid var(--red);padding:40px 0;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer h3{color:#fff;font-size:26px;margin-bottom:6px}
+footer a:hover{color:#fff}
+.fl{display:flex;gap:16px;flex-wrap:wrap;font-weight:500}
+.fpartner{margin-top:10px;font-size:14px}
+.fpartner a{color:var(--blue);font-weight:600}
+footer .copy{margin-top:22px;font-size:14px}
+
+/* ----- 404 ----- */
+.notfound{padding:90px 0;text-align:center}
+.notfound h1{font-size:clamp(64px,16vw,160px);color:var(--red)}
+.notfound p{color:var(--mute);font-size:19px;margin:14px 0 26px}
+
+/* ----- responsive ----- */
+@media(max-width:960px){.teams{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+  .feature,.crew,.partner,.tblock{grid-template-columns:1fr}
+  .minis,.cards3,.nextprev{grid-template-columns:1fr}
+  .arch{opacity:.35;width:80vw}
+  .hero .wrap{padding-bottom:70px}
+  .partner .lg{width:70px;height:70px}
+  .nextprev .next{text-align:left}
+  .statbar .wrap{gap:8px}
+}
+@media(max-width:560px){
+  .teams{grid-template-columns:1fr}
+  .eprow{grid-template-columns:76px 1fr}
+  .eprow .tag{grid-column:2;justify-self:start}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+
+/* ----- mic drop ----- */
+.micdrop{display:grid;grid-template-columns:1.6fr 1fr;gap:20px;align-items:start}
+.micbox,.micside{border:1px solid var(--line);border-radius:6px;padding:24px;background:var(--bg2)}
+.micbox h2{font-size:30px;margin-bottom:8px}
+.micside h3{font-size:24px;margin-bottom:8px}
+.micbox p,.micside p{color:var(--mute);margin:0 0 16px}
+.micbox iframe{display:block;width:100%;border:0;border-radius:6px;background:#fff;margin:4px 0 14px}
+.micbox .fine{font-size:14px;margin:0}
+.rules{margin:0;padding-left:20px;color:var(--mute);line-height:1.7}
+@media(max-width:780px){.micdrop{grid-template-columns:1fr}}
